@@ -32,6 +32,22 @@ export const siteConfig = {
 			link: "https://github.com/anoopgeorg/llm-text-detection",
 			skills: ["1D-CNN", "MLflow", "DVC", "AWS Elastic Beanstalk", "NLP"],
 		},
+		{
+			name: "Semantic Router",
+			description:
+				"Lightweight embedding-based routing system that classifies and directs user queries to specialized agents or knowledge bases using similarity matching instead of expensive LLM calls, with confidence thresholding and LLM fallback for low-confidence cases.",
+			link: "https://github.com/anoopgeorg/semantic-router",
+			skills: ["Python", "FastAPI", "Sentence Transformers", "FAISS", "Semantic Routing"],
+			inProgress: true,
+		},
+		{
+			name: "LLM Inference Suite",
+			description:
+				"Benchmarking suite for evaluating quantization strategies on 7B-parameter LLMs, comparing throughput, latency, memory usage, and output quality (via HellaSwag) across FP16, GPTQ INT4, and GGUF Q4_K_M on consumer and cloud GPUs.",
+			link: "https://github.com/anoopgeorg/llm-inference-suite",
+			skills: ["Python", "Model Quantization", "GPTQ", "GGUF", "LLM Benchmarking"],
+			inProgress: true,
+		},
 	],
 	experience: [
 		{
